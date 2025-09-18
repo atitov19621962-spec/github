@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка профиля</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .profile-card {
+            width: 300px; /* Ширина */
+            height: 300px; /* Высота */
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+
+        .profile-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin: 10px 0;
+        }
+
+        .title {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        .skills ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .skills li {
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <img src="mkit.png" alt="Фото профиля" class="profile-img">
+        <h1>Титов Андрей</h1>
+        <p class="title">Студент МКИТ</p>
+        
+        <div class="skills">
+            <h3>Навыки:</h3>
+            <ul>
+                <li>HTML/CSS</li>
+                <li>C++</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
